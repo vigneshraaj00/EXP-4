@@ -1,4 +1,6 @@
 # Experiment 4: DeFi Lending and Borrowing Protocol
+# NAME : Vignesh Raaj
+# REG NO : 212223230239
 # Aim:
 To build a decentralized lending protocol where users can deposit assets to earn interest and borrow assets by providing collateral. This experiment introduces concepts like overcollateralization, liquidity pools, and interest accrual in DeFi.
 
@@ -93,5 +95,14 @@ Introduces risk management: overcollateralization and liquidation.
 
 Directly related to DeFi protocols like Aave and Compound.
 
+# Output:
+
+
+<img width="1920" height="1200" alt="Screenshot 2026-08-20 142743" src="https://github.com/user-attachments/assets/638c33b8-990f-4d9d-b6e6-99902b970cd2" />
+
+<img width="1920" height="1200" alt="Screenshot 2026-08-20 142827" src="https://github.com/user-attachments/assets/4ff00404-93bf-46da-abac-800d4916c8f3" />
+
 # RESULT : 
+
+Thus decentralized lending protocol where users can deposit assets to earn interest and borrow assets by providing collateral is executed successfully.
 
